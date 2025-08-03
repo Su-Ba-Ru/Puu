@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>くまのプーさん紹介サイト＆クイズ</title>
+<style>
+  body {
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic Pro", Meiryo, sans-serif;
+    line-height: 1.6;
+    background: #fff7d6;
+    color: #5a3e1b;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  h1, h2, h3 {
+    text-align: center;
+  }
+  h1 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+  }
+  h2 {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+  }
+  p {
+    margin-bottom: 1rem;
+  }
+  section {
+    background: #fff3c4;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 2rem;
+    box-shadow: 0 0 10px #c8b36a;
+  }
+  .quiz-container {
+    background: #fff9e6;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 8px #c1a954;
+  }
+  .question {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  ul.answers {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+  }
+  ul.answers li {
+    margin-bottom: 8px;
+  }
+  button {
+    background-color: #f5a623;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  button:hover {
+    background-color: #d48806;
+  }
+  .answer {
+    display: none;
+    margin-top: 5px;
+    padding: 8px;
+    background: #fffbdd;
+    border-left: 4px solid #f5a623;
+  }
+</style>
+</head>
+<body>
+
+<h1>くまのプーさん紹介サイト＆クイズ</h1>
+
+<section id="introduction">
+  <h2>プーさんの魅力と人生、生き様</h2>
+  <p>くまのプーさんは、1926年にイギリスの作家A.A.ミルンによって生み出された愛らしいキャラクターです。小さな子供から大人まで世界中の人々に愛されており、その素朴で優しい性格が多くのファンを魅了しています。</p>
+  <p>プーさんの物語は、ミルンの息子クリストファー・ロビンをモデルにしたキャラクターたちが住む「100エーカーの森」を舞台に展開されます。そこでは友情、冒険、そして日常の小さな喜びや悲しみが描かれています。</p>
+  <h3>プーさんの特徴</h3>
+  <p>プーさんは特に「はちみつ」が大好物で、物語中でもしばしばはちみつを求めて冒険に出かけます。素直で穏やかな性格でありながら、ちょっと抜けているところが愛される理由の一つです。</p>
+  <h3>友情の象徴</h3>
+  <p>プーさんはピグレット、ティガー、イーヨー、ラビットなど、多彩な友達に囲まれています。それぞれの個性豊かな仲間たちとの関係は、友情の大切さや多様性を教えてくれます。</p>
+  <h3>ディズニーとの関わり</h3>
+  <p>ウォルト・ディズニーはプーさんの物語に感銘を受け、1960年代にアニメ化。これにより世界中にプーさんの人気が広まりました。ディズニー版のプーさんはアニメーションならではの温かみのある表現で、多くの人の心に残るキャラクターとなっています。</p>
+</section>
+
+<section id="pooh-extra-info">
+  <h2>プーさんにまつわる興味深い話・都市伝説・雑学</h2>
+  <h3>1. プーさんのモデルは実在のクマ？</h3>
+  <p>くまのプーさんはただの架空のキャラクターと思われがちですが、実は「実在したクマ」がモデルだという話があります。作者のA.A.ミルンの息子クリストファー・ロビンが持っていた本物のぬいぐるみが元になっており、そのぬいぐるみはロンドンのヴィクトリア＆アルバート博物館に今でも展示されています。</p>
+  <p>また、プーさんの行動や動きが実際のクマの習性に近いという説もあり、はちみつを食べる習性などはクマの生態から着想を得ていると言われています。</p>
+  <h3>2. プーさんのキャラクターに込められた深い意味</h3>
+  <p>一部の研究者やファンの間では、プーさんの物語の登場人物は作者の家族の精神状態や感情を象徴している、という都市伝説的な解釈もあります。</p>
+  <ul>
+    <li>プーさんは純粋で単純な性格を表し、</li>
+    <li>ピグレットは不安や心配性、</li>
+    <li>イーヨーは悲しみや憂鬱、</li>
+    <li>ティガーはエネルギーと活発さ、</li>
+    <li>ラビットは実務的な面を象徴している、など。</li>
+  </ul>
+  <p>この解釈は物語に深みを与え、多くのファンの間で語り継がれています。</p>
+  <h3>3. プーさんのぬいぐるみが「生きている」都市伝説</h3>
+  <p>日本の一部のプーさんファンの間で、「夜中になるとプーさんのぬいぐるみが動く」という噂があります。もちろん科学的根拠はありませんが、プーさんの表情がとても温かいため、子どもたちがそう感じるのかもしれません。</p>
+  <p>また、ディズニーランドの裏話として、パーク内のプーさんエリアには「秘密のメッセージ」が隠されているという噂もあります。ファンの間で探し合うのが楽しまれています。</p>
+  <h3>4. ディズニー版プーさんと原作の違い</h3>
+  <p>ディズニー版のプーさんはアニメーションらしい明るく楽しいキャラクターに仕上がっていますが、原作ではもっと哲学的で静かな味わいがあります。原作の物語は子どもの成長や人生の本質についてのメッセージを含んでいます。</p>
+  <p>ディズニーは世界中の子どもたちに親しまれるようにデザインを変えたため、ファンの中には「原作のプーさんの方が好き」という人も多いです。</p>
+  <h3>5. プーさんの声優について</h3>
+  <p>日本でプーさんの声を担当した声優は複数いますが、有名なのはジム・カミングスというアメリカ人の声優です。彼の柔らかくて優しい声がプーさんの穏やかなキャラクターにぴったり合っており、長年ファンから愛されています。</p>
+</section>
+
+<!-- 既存の20問クイズの後に追記 -->
+<div>
+  <h2>ディズニークイズ 全17問】 くまのプーさん ランダム</h2>
+
+  <div>
+    <div class="question">1. プーさんが住む森の名前は？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq1" value="200エーカーの森">200エーカーの森</label></li>
+      <li><label><input type="radio" name="dq1" value="150エーカーの森">150エーカーの森</label></li>
+      <li><label><input type="radio" name="dq1" value="100エーカーの森">100エーカーの森</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq1', '200エーカーの森', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">2. 『新くまのプーさん』に登場する、はちみつ泥棒のヒイタチの名前は？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq2" value="スタン">スタン</label></li>
+      <li><label><input type="radio" name="dq2" value="イール">イール</label></li>
+      <li><label><input type="radio" name="dq2" value="ヘフ">ヘフ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq2', 'ヘフ', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">3. クリストファー・ロピンのモデルになった人は？（くまのプーさん）</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq3" value="原作者の息子">原作者の息子</label></li>
+      <li><label><input type="radio" name="dq3" value="原作者の甥">原作者の甥</label></li>
+      <li><label><input type="radio" name="dq3" value="原作者の友人の子">原作者の友人の子</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq3', '原作者の息子', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">4. イーヨーの好物は？（くまのプーさん）</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq4" value="アザミ">アザミ</label></li>
+      <li><label><input type="radio" name="dq4" value="ワラビ">ワラビ</label></li>
+      <li><label><input type="radio" name="dq4" value="ガマズミ">ガマズミ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq4', 'アザミ', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">5. プーさんの家の表札に書いてある名前は？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq5" value="サンダース">サンダース</label></li>
+      <li><label><input type="radio" name="dq5" value="エルヴィス">エルヴィス</label></li>
+      <li><label><input type="radio" name="dq5" value="フェリクス">フェリクス</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq5', 'サンダース', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">6. ピグレットは何のぬいぐるみ？（くまのプーさん）</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq6" value="ネズミ">ネズミ</label></li>
+      <li><label><input type="radio" name="dq6" value="ウサギ">ウサギ</label></li>
+      <li><label><input type="radio" name="dq6" value="ブタ">ブタ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq6', 'ブタ', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">7. プーさんに登場するはちみつ泥棒は（　　　）とヒイタチ</div>
+    <input type="text" name="dq7" id="dq7" placeholder="答えを入力してください" style="width: 100%; padding: 8px; margin-bottom: 8px;">
+    <button onclick="checkTextAnswer('dq7', 'ミツバチ', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">8. 東京ディズニーランドにあるプーさんのアトラクションは、プーさんの（　　　　　）</div>
+    <input type="text" name="dq8" id="dq8" placeholder="答えを入力してください" style="width: 100%; padding: 8px; margin-bottom: 8px;">
+    <button onclick="checkTextAnswer('dq8', 'ハニーハント', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">9. プーさんがいつも着ている服の色は？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq9" value="茶">茶</label></li>
+      <li><label><input type="radio" name="dq9" value="青">青</label></li>
+      <li><label><input type="radio" name="dq9" value="赤">赤</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq9', '赤', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">10. プーさんに登場するラビットは何色のウサギ？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq10" value="ピンク色">ピンク色</label></li>
+      <li><label><input type="radio" name="dq10" value="黄色">黄色</label></li>
+      <li><label><input type="radio" name="dq10" value="白色">白色</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq10', '黄色', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">11. プーさんで使用されている曲はどれ？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq11" value="生まれてはじめて">生まれてはじめて</label></li>
+      <li><label><input type="radio" name="dq11" value="おなかグーグー">おなかグーグー</label></li>
+      <li><label><input type="radio" name="dq11" value="リーダーにつづけ">リーダーにつづけ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq11', 'おなかグーグー', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">12. ランピーはなにの子ども？（プーさん）</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq12" value="ハチ">ハチ</label></li>
+      <li><label><input type="radio" name="dq12" value="ズオウ">ズオウ</label></li>
+      <li><label><input type="radio" name="dq12" value="ヒイタチ">ヒイタチ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq12', 'ズオウ', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">13. くまのプーさんの原作者の名前はどれ？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq13" value="ラドヤード・キプリング">ラドヤード・キプリング</label></li>
+      <li><label><input type="radio" name="dq13" value="アラン・アレクサンダー・ミルン">アラン・アレクサンダー・ミルン</label></li>
+      <li><label><input type="radio" name="dq13" value="ジョーン・ゲイル・ロビンソン">ジョーン・ゲイル・ロビンソン</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq13', 'アラン・アレクサンダー・ミルン', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">14. ディズニーの作品としてプーさんが初めて公開された日付は？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq14" value="10/14">10/14</label></li>
+      <li><label><input type="radio" name="dq14" value="2/4">2/4</label></li>
+      <li><label><input type="radio" name="dq14" value="8/3">8/3</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq14', '8/3', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">15. 最初に公開されたプーさんの作品はどれ？</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq15" value="プーさんと大あらし">プーさんと大あらし</label></li>
+      <li><label><input type="radio" name="dq15" value="プーさんとティガー">プーさんとティガー</label></li>
+      <li><label><input type="radio" name="dq15" value="プーさんとはちみつ">プーさんとはちみつ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq15', 'プーさんと大あらし', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">16. プーさんを実写化した際の映画のタイトルは？『プーと（　　　　）』</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq16" value="大人になった僕">大人になった僕</label></li>
+      <li><label><input type="radio" name="dq16" value="思い出の日々">思い出の日々</label></li>
+      <li><label><input type="radio" name="dq16" value="美しい贈り物">美しい贈り物</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq16', '思い出の日々', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+  <div>
+    <div class="question">17. ティガーを主人公とした作品の副題は？『ティガー・ムービー　（　　　　　　　）』</div>
+    <ul class="answers">
+      <li><label><input type="radio" name="dq17" value="プーさんとなかまたち">プーさんとなかまたち</label></li>
+      <li><label><input type="radio" name="dq17" value="プーさんの贈り物">プーさんの贈り物</label></li>
+      <li><label><input type="radio" name="dq17" value="プーさんをさがせ">プーさんをさがせ</label></li>
+    </ul>
+    <button onclick="checkAnswer('dq17', 'プーさんとなかまたち', this)">答えを確認</button>
+    <div class="answer"></div>
+  </div>
+
+</div>
+
+<script>
+  function checkAnswer(questionName, correctAnswer, btn) {
+    const answers = document.getElementsByName(questionName);
+    let selected = null;
+    for (const a of answers) {
+      if (a.checked) selected = a.value;
+    }
+    const answerDiv = btn.nextElementSibling;
+    if (selected === null) {
+      answerDiv.style.display = 'block';
+      answerDiv.textContent = "まず選択肢を選んでください。";
+      return;
+    }
+    if (selected === correctAnswer) {
+      answerDiv.style.display = 'block';
+      answerDiv.textContent = "正解！🎉";
+    } else {
+      answerDiv.style.display = 'block';
+      answerDiv.textContent = "不正解。正解は「" + correctAnswer + "」です。";
+    }
+  }
+
+  function checkTextAnswer(inputId, correctAnswer, btn) {
+    const input = document.getElementById(inputId);
+    const answerDiv = btn.nextElementSibling;
+    if (!input.value.trim()) {
+      answerDiv.style.display = 'block';
+      answerDiv.textContent = "答えを入力してください。";
+      return;
+    }
+    if (input.value.trim() === correctAnswer) {
+      answerDiv.style.display = 'block';
+      answerDiv.textContent = "正解！🎉";
+    } else {
+      answerDiv.style.display = 'block';
+      answerDiv.textContent = "不正解。正解は「" + correctAnswer + "」です。";
+    }
+  }
+</script>
+
+
+</body>
+</html>
